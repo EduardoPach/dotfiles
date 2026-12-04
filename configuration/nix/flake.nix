@@ -93,6 +93,8 @@
           "jira-cli" # Jira CLI
           "ffmpeg" # FFmpeg for video and audio processing
           "herdr" # https://herdr.dev/ -> tmux for agents
+          "cloudflared" # Cloudflare Tunnel client -> public HTTPS access to locally hosted Agora (argmax/agora)
+          "livekit" # LiveKit server (SFU) -> carries the live call audio for Agora (argmax/agora)
         ];        # CLI tools from Homebrew
         casks = [ 
           "raycast" # Raycast -> better Spotlight
